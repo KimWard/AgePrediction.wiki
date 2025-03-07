@@ -775,11 +775,6 @@ Prediction with Multiple Linear Regression<o:p></o:p></span></b></p>
 
 <p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
 text-indent:.5in;line-height:150%'><b><span style='font-size:12.0pt;line-height:
-150%;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'>Executive
-Summary<o:p></o:p></span></b></p>
-
-<p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
-text-indent:.5in;line-height:150%'><b><span style='font-size:12.0pt;line-height:
 150%;mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><o:p>&nbsp;</o:p></span></b></p>
 
 <p style='margin:0in;text-indent:.5in;line-height:150%;background:white'><span
